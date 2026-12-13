@@ -12,4 +12,4 @@ A fast, on-device clipping tool for making **YouTube Shorts** and **Instagram Re
 ### Download
 Tap `KiyoClip v1.0.0` below to download and install on Android.
 
-Link:- https://github.com/dubeykartik03/kiyoclip-download/releases/download/1.0.0/KiyoClip.v1.0.0.apk
+Link:- https://github.com/dubeykartik03/kiyoclip-download/releases/latest/download/KiyoClip.apk
