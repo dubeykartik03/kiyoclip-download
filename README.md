@@ -10,4 +10,6 @@ A fast, on-device clipping tool for making **YouTube Shorts** and **Instagram Re
 - Use one-tap **Automation** to clip, frame, and save straight to your Library
 
 ### Download
-Tap `app-arm64-v8a-release.apk` below to download and install on Android.
+Tap `KiyoClip v1.0.0` below to download and install on Android.
+
+Link:- https://github.com/dubeykartik03/kiyoclip-download/releases/download/1.0.0/KiyoClip.v1.0.0.apk
